@@ -1,0 +1,6 @@
+{
+  "name": "Artisan Market",
+  "description": "An e-commerce marketplace for handcrafted goods with secure payment and user reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
